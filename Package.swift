@@ -10,8 +10,8 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "AlprKit",
-      url: "https://github.com/parkr-app/alpr-ios/releases/download/0.5.2/AlprKit-0.5.2.xcframework.zip",
-      checksum: "4ae1fa6d63de6413b086b3f7b27201dad02e65a51e9cd2c6a3a8bdb58ab9d084"
+      url: "https://github.com/parkr-app/alpr-ios/releases/download/0.5.3/AlprKit-0.5.3.xcframework.zip",
+      checksum: "946881fb69dd49ab2dbb29d54fc5d340145b14e3be3706ed7f6fdf77a3cc5e3d"
     ),
   ]
 )
